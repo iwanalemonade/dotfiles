@@ -1,0 +1,11 @@
+bind ^Space mark main
+
+# The suspend key is ^T,^Z by default for some reason
+bind ^Z suspend main
+
+set titlecolor bold,magenta,magenta
+set statuscolor bold,magenta,magenta
+set numbercolor bold,magenta,magenta
+
+set nohelp
+set linenumbers
