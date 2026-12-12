@@ -1,0 +1,6 @@
+# Allow Alt key to be used
+mod_meta_mode=esc
+
+use_scrollbar=false
+fg_color=#ffffff
+bg_color=#323232
