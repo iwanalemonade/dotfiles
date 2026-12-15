@@ -3,9 +3,9 @@ bind ^Space mark main
 # The suspend key is ^T,^Z by default for some reason
 bind ^Z suspend main
 
-set titlecolor bold,magenta,magenta
-set statuscolor bold,magenta,magenta
-set numbercolor bold,magenta,magenta
+set titlecolor bold,white,normal
+set statuscolor bold,white,normal
+set numbercolor bold,white,normal
 
 set nohelp
 set linenumbers
