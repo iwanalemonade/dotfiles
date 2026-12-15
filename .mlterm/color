@@ -1,6 +1,0 @@
-# This is for nano. Magenta's probably a rare color to find.
-
-# This one's for background so it matches my terminal
-magenta=#323232
-# This one's for the text like line numbers. It's bold text magenta
-hl_magenta=#5C5C5C
