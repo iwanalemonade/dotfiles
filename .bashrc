@@ -6,6 +6,8 @@
 alias e='tmux attach-session -t dev'
 alias la='ls -la'
 alias ls='ls --color=auto'
+alias ..='cd ..'
+
 PS1='[\u@\h \W]\$ '
 
 export XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-/tmp/$(id -u)-runtime-dir}
