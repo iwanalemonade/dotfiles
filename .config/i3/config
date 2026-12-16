@@ -199,6 +199,12 @@ bindsym Mod4+r mode "resize"
 # finds out, if available)
 bar {
         status_command i3status
+
+        colors {
+            statusline #ffffff
+            background #323232
+            inactive_workspace #323232 #323232 #ffffff
+        }
 }
 
 #######################################################################
