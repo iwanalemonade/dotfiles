@@ -34,7 +34,7 @@ exec --no-startup-id nm-applet
 
 # Use xwallpaper to set the wallpaper
 
-exec xwallpaper --zoom $HOME/.wallpaper.jpg
+exec --no-startup-id xwallpaper --zoom /.wallpaper.jpg
 
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
