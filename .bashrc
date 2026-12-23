@@ -18,3 +18,5 @@ export XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-/tmp/$(id -u)-runtime-dir}
 }
 
 export PATH="$HOME/.cargo/bin:$PATH"
+
+bind 'set completion-ignore-case on'
