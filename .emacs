@@ -16,6 +16,8 @@
 	      indent-tabs-mode nil
 	      compilation-scroll-output t)
 
+(setq default-directory "c:/Users/lemonade/Documents/Dev")
+
 (add-to-list 'load-path (expand-file-name "elcord" user-emacs-directory))
 (require 'elcord)
 (elcord-mode)
@@ -26,7 +28,7 @@
 
 (add-to-list 'auto-mode-alist '("\\.go\\'" . go-ts-mode))
 (add-to-list 'auto-mode-alist '("\\.mod\\'" . go-mod-ts-mode))
-(add-to-list 'auto-mode-alist '("\\.ts\\'" . typescript-ts-mode))
+(add-to-list 'auto-mode-alist '("\\.py\\'" . python-ts-mode))
 
 (set-background-color "#323232")
 (set-foreground-color "#FFFFFF")
